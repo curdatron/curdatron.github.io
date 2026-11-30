@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sue Curd Memorial//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:sue-curd-memorial-20261216@memorial.local
+DTSTAMP:20261130T120000Z
+DTSTART:20261216T140000Z
+SUMMARY:Memorial for Sue Curd
+LOCATION:Quaker Meeting House\, 23 Church Street\, Littlehampton\, BN17 5EL
+DESCRIPTION:Traditional Quaker memorial. Expected to last 30-60 minutes wi
+ th no fixed finishing time. Zoom details to follow. Wake arrangements pro
+ visional.
+END:VEVENT
+END:VCALENDAR
